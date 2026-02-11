@@ -16,23 +16,23 @@
 ## 使用方法
 
 ### 1. 单个或多个文件压缩
-将一个或多个视频文件直接拖拽到 `compress_video.bat` 文件图标上。
+将一个或多个视频文件直接拖拽到 `YingSuo.bat` 文件图标上。
 
 ### 2. 命令行使用
 在终端中运行：
 ```cmd
-compress_video.bat "视频路径"
+YingSuo.bat "视频路径"
 ```
 
 ### 3. 批量压缩
-直接双击运行 `compress_video.bat`，根据提示输入 `Y` 即可扫描并压缩当前目录及子目录下的所有支持的视频文件。
+直接双击运行 `YingSuo.bat`，根据提示输入 `Y` 即可扫描并压缩当前目录及子目录下的所有支持的视频文件。
 
 ## 支持格式
 支持常见的视频格式，包括但不限于：
 - .mp4, .avi, .mkv, .mov, .wmv, .flv, .webm, .m4v, .ts, .mts
 
 ## 配置说明
-你可以通过编辑 `compress_video.bat` 中的以下变量来调整压缩参数：
+你可以通过编辑 `YingSuo.bat` 中的以下变量来调整压缩参数：
 - `TARGET_FPS`: 目标帧率（默认 24）
 - `CRF`: 质量系数（0-51，越小质量越好，建议 18-28）
 - `PRESET`: 压缩预设（如 `fast`, `medium`, `slow`, `slower`）
